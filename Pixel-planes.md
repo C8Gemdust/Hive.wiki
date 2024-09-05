@@ -1,0 +1,1 @@
+So this is a game I originally made on scratch and I'm trying to translate it to js
