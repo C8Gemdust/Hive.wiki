@@ -1,0 +1,1 @@
+So I play splatoon 3, which has a problem: there are so many weapons that it's very difficult to remember every kit. So I made this so I can check it whenever I want.
